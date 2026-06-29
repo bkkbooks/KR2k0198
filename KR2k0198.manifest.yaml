@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR2k0198/v1
+canonical_location: https://kanripo.org/bkk/KR2k0198/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 梁元帝職貢圖一卷
+  identifiers:
+    krp: KR2k0198
+  tags:
+    kr-categories: KR2k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0198.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR2k0198_001.yaml, hash: 'sha256:d586fae7c6087d1f0c50ef49c69e3b0dec06fc63cb268963fe01af0d1a904b88'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2k0198_001.markers.yaml, hash: 'sha256:cf69fc27bc47b09cb39a5ba91fb6773133e7a2e18b4cfae6a52076077baf1738'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2k0198_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 339
+  label: 梁元帝職貢圖
+  type: section
+  level: 1
+hash: sha256:56689ca46707eb63e81aba9dd0219cdb7c189f6791e505d88417419648a24286
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
