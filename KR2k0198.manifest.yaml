@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2k0198_001.yaml, hash: 'sha256:d586fae7c6087d1f0c50ef49c69e3b0dec06fc63cb268963fe01af0d1a904b88'}
+  - {seq: 1, filename: KR2k0198_001.yaml, hash: 'sha256:4897a898891bffde9cb68d984c98d30d6381167121920618132bac2e19cad140'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2k0198_001.markers.yaml, hash: 'sha256:cf69fc27bc47b09cb39a5ba91fb6773133e7a2e18b4cfae6a52076077baf1738'}
+  - {seq: 1, role: markers, filename: assets/KR2k0198_001.markers.yaml, hash: 'sha256:1e3c8f365a2025abe17a557cb1409c44c47bd84f223d59f691cd9bab6f133cbb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 梁元帝職貢圖
   type: section
   level: 1
-hash: sha256:56689ca46707eb63e81aba9dd0219cdb7c189f6791e505d88417419648a24286
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c9a02359f13cfe60e0c9fe79623283d9c35f8a271ae897f490817d5a9f5a615d
