@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2k0198/v1
 canonical_location: https://kanripo.org/bkk/KR2k0198/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 梁元帝職貢圖一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2k0198_001.yaml, hash: 'sha256:4897a898891bffde9cb68d984c98d30d6381167121920618132bac2e19cad140'}
+  - {seq: 1, filename: KR2k0198_001.yaml, hash: 'sha256:f648a04db170fcfc50729c43e19a34eebac5fa400718e506127314fa1bdd54d1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2k0198_001.markers.yaml, hash: 'sha256:1e3c8f365a2025abe17a557cb1409c44c47bd84f223d59f691cd9bab6f133cbb'}
+  - {seq: 1, role: markers, filename: assets/KR2k0198_001.markers.yaml, hash: 'sha256:146e9b8e40956c04431f33350310f779f56c955c6a834ab0a640611c1d926096'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 梁元帝職貢圖
   type: section
   level: 1
-hash: sha256:c9a02359f13cfe60e0c9fe79623283d9c35f8a271ae897f490817d5a9f5a615d
+hash: sha256:b8f6d4a6c71f6115e07613507efb1880429b885c21565ff95bee11f5ed106101
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
